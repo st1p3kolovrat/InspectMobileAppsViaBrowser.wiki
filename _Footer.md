@@ -1,1 +1,1 @@
-                               ![](http://applyquality.com/img/165.png)
+![](http://applyquality.com/img/165.png)
