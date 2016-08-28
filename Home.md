@@ -15,7 +15,7 @@ Add  screenshots and gifs
 
 Settings -> Safari -> Advanced -> Web Inspector
 
-// 
+![2step](https://cloud.githubusercontent.com/assets/11440824/18031976/b48928c6-6cc4-11e6-91e9-069ba1f85c8c.gif) 
 
 3. Connect the _iOS device_ and your _computer_ with _Lightning Cable_
 
