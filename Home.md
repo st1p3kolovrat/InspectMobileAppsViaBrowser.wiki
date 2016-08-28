@@ -1,6 +1,5 @@
 To-Do: 
 
-- Steps for iOS app
 - Steps for Android app
 
 ----
