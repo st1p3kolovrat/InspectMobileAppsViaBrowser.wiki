@@ -5,8 +5,9 @@ To-Do:
 ----
 Add  screenshots and gifs
 
+#Few simple steps to inspect the mobile application in development
 
-#iOS
+##iOS
 
 ### STEP 1: Install the app on your iOS device
 
