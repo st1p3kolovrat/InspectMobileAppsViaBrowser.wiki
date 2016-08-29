@@ -21,7 +21,7 @@ Settings -> Safari -> Advanced -> Web Inspector
 
 ###  STEP 4: Connect the _iOS device_ and your _computer_ with _Lightning Cable_
 
-### STEP 5: On your computer, Open **Safari** browser
+### STEP 5: On your mac, Open **Safari** browser
 
  - Click `Develop`
 
